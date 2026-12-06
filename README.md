@@ -20,10 +20,10 @@ Tools & Technologies
 Business Objective
 To transform raw trip data into actionable insights that can support demand forecasting, resource allocation and operational efficiency.
 
-## Dashboard Preview
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9fde9cbe-dcff-468d-84c6-ddc1971c945d" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42d46e7f-3ce5-4267-8e6a-54b88ff25d49" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f473db56-66b5-449a-8d6e-bd563dce1901" />
+Dashboard Preview
+<img width="1195" height="666" alt="image" src="https://github.com/user-attachments/assets/4df6660e-93d5-4be3-9e7c-99f4c822583a" />
+<img width="1197" height="681" alt="image" src="https://github.com/user-attachments/assets/13640773-01db-41ce-854e-d7a1dbeade7e" />
+<img width="1207" height="681" alt="image" src="https://github.com/user-attachments/assets/d95f27fa-e830-4d50-9473-c13139f3f48b" />
 
 Project Files
 - `Uber trip analysis dashboard.pbix` – Interactive Power BI dashboard.
